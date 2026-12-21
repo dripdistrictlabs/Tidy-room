@@ -564,12 +564,13 @@ export default class LevelScene extends Phaser.Scene {
     haptics.wrong();
     const layer = [];
     layer.push(dim(this, 0.4).setDepth(6000));
-    layer.push(panel(this, 540, 1000, 820, 620).setDepth(6001));
-    layer.push(this.add.text(540, 790, 'Tray full!', textStyle(76)).setOrigin(0.5).setDepth(6002));
-    layer.push(this.add.text(540, 880, 'Put the last 3 items back and try another way?', textStyle(38, HEX.ink, { align: 'center', wordWrap: { width: 680 } })).setOrigin(0.5).setDepth(6002));
-    const close = () => layer.forEach((o) => o.destroy());
-    layer.push(button(this, 540, 1020, 'Undo 3 (free)', () => { close(); this.trayFullOpen = false; this.undoTray(3); }, { w: 560 }).setDepth(6002));
-    layer.push(button(this, 540, 1170, 'Restart room', () => { close(); this.scene.start('Level', { index: this.index }); }, { w: 560, fill: 0xffffff }).setDepth(6002));
+    layer.push(panel(this, 540, 1010, 820, 720).setDepth(6001));
+    layer.push(this.add.text(540, 780, 'Tray full!', textStyle(76)).setOrigin(0.5).setDepth(6002));
+    layer.push(this.add.text(540, 870, 'No room left in the tray. Try the room again!', textStyle(38, HEX.ink, { align: 'center', wordWrap: { width: 680 } })).setOrigin(0.5).setDepth(6002));
+    const cat = this.add.image(540, 975, 'kitten_guilty').setDisplaySize(130, 130).setDepth(6002);
+    layer.push(cat);
+    layer.push(button(this, 540, 1110, 'Try again', () => this.scene.start('Level', { index: this.index }), { w: 560 }).setDepth(6002));
+    layer.push(button(this, 540, 1250, 'Back to map', () => { music.start(true); this.scene.start('Map'); }, { w: 560, fill: 0xffffff }).setDepth(6002));
   }
 
   undoTray(n) {

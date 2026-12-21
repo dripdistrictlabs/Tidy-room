@@ -6,8 +6,8 @@ A cozy portrait puzzle game: drag messy items into the right boxes and help **Tu
 - **Tap** an item on top of a pile: it flies into its box if that box is out, or waits in the **7-slot tray** if not
 - Covered items are dimmed and locked until everything on top of them is gone
 - Boxes show a name and a counter (e.g. `Toys 0/6`); a full box closes and the next one slides in
-- Tray full: a gentle choice to **Undo 3** (free) or restart the room, no lives
-- Stars come from the fullest the tray ever got (≤3 = 3 stars, 4–5 = 2, 6–7 = 1); a hint or undo caps at 2
+- Tray full: the room fails and you try it again (no lives, no waiting)
+- Stars come from the fullest the tray ever got (≤3 = 3 stars, 4–5 = 2, 6–7 = 1); a hint caps at 2
 - All art is flat SVG drawn in code with a lighting pass for a soft 3D look; all sounds are synthesized, so there are no asset files
 
 ## Rooms

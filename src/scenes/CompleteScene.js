@@ -34,7 +34,7 @@ export default class CompleteScene extends Phaser.Scene {
         });
       }
     }
-    const note = usedHelp ? 'Used a hint or undo (max 2 stars)' : peakTray === 0 ? 'Perfect: the tray stayed empty!' : `Tray peak: ${peakTray} of 7 slots`;
+    const note = usedHelp ? 'Used a hint (max 2 stars)' : peakTray === 0 ? 'Perfect: the tray stayed empty!' : `Tray peak: ${peakTray} of 7 slots`;
     this.add.text(540, top + 500, note, textStyle(40, HEX.ink)).setOrigin(0.5).setAlpha(0.8);
     void improved;
 
