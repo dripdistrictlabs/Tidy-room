@@ -58,9 +58,13 @@ export function textStyle(size, color = HEX.ink, extra = {}) {
   return { fontFamily: FONT, fontSize: `${size}px`, color, fontStyle: 'bold', ...extra };
 }
 
-// Stars from wrong drops: 0-1 => 3, 2-3 => 2, 4+ => 1. A hint caps the result at 2.
-export function starsFor(wrongDrops, usedHint) {
-  let s = wrongDrops <= 1 ? 3 : wrongDrops <= 3 ? 2 : 1;
-  if (usedHint) s = Math.min(s, 2);
+// The holding tray: items wait here when their box is not out yet. Full tray = stuck.
+export const TRAY_SLOTS = 7;
+
+// Stars from the fullest the tray ever got: up to 3 items => 3 stars, 4-5 => 2, 6-7 => 1.
+// Using a hint or an undo caps the result at 2.
+export function starsFor(peakTray, usedHelp) {
+  let s = peakTray <= 3 ? 3 : peakTray <= 5 ? 2 : 1;
+  if (usedHelp) s = Math.min(s, 2);
   return s;
 }

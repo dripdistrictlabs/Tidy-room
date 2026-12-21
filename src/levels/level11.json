@@ -1,248 +1,451 @@
 {
-  "id": "l11",
-  "name": "Whole house: party prep",
-  "finale": true,
-  "short": "Party prep",
-  "areas": [
+ "id": "l11",
+ "name": "Whole house: party prep",
+ "short": "Party prep",
+ "finale": true,
+ "areas": [
+  {
+   "name": "Hallway",
+   "theme": "hallway",
+   "wall": "#FFD9C2",
+   "floor": "#E0B48A",
+   "boxSlots": 2,
+   "tip": "Party soon! First the hallway.",
+   "piles": [
+    [
+     220,
+     980,
+     130
+    ],
+    [
+     540,
+     1050,
+     130
+    ],
+    [
+     860,
+     980,
+     130
+    ],
+    [
+     880,
+     330,
+     90
+    ]
+   ],
+   "boxes": [
     {
-      "name": "Hallway",
-      "theme": "hallway",
-      "wall": "#FFD9C2",
-      "floor": "#E0B48A",
-      "tip": "Party time soon! First the hallway: pair up the shoes.",
-      "zones": [
-        [
-          60,
-          830,
-          960,
-          320
-        ],
-        [
-          790,
-          330,
-          200,
-          40
-        ]
-      ],
-      "boxes": [
-        {
-          "kind": "shoes",
-          "icon": "shoepair",
-          "iconColor": "red"
-        },
-        {
-          "kind": "umbrellas",
-          "icon": "umbrella"
-        },
-        {
-          "kind": "keys",
-          "icon": "keys"
-        }
-      ],
-      "items": [
-        {
-          "art": "shoe",
-          "box": "shoes",
-          "color": "red",
-          "pair": "red",
-          "pairArt": "shoepair"
-        },
-        {
-          "art": "shoe",
-          "box": "shoes",
-          "color": "red",
-          "pair": "red",
-          "pairArt": "shoepair"
-        },
-        {
-          "art": "shoe",
-          "box": "shoes",
-          "color": "blue",
-          "pair": "blue",
-          "pairArt": "shoepair"
-        },
-        {
-          "art": "shoe",
-          "box": "shoes",
-          "color": "blue",
-          "pair": "blue",
-          "pairArt": "shoepair"
-        },
-        {
-          "art": "umbrella",
-          "box": "umbrellas"
-        },
-        {
-          "art": "umbrella",
-          "box": "umbrellas",
-          "color": "teal"
-        },
-        {
-          "art": "keys",
-          "box": "keys"
-        },
-        {
-          "art": "keys",
-          "box": "keys",
-          "color": "grey"
-        }
-      ]
+     "kind": "shoes",
+     "name": "Shoes",
+     "icon": "shoe"
     },
     {
-      "name": "Dining room",
-      "theme": "dining",
-      "wall": "#FFE9B0",
-      "floor": "#E0B48A",
-      "tip": "Now the dining room. Check under the pot and in the drawer!",
-      "zones": [
-        [
-          60,
-          830,
-          960,
-          320
-        ],
-        [
-          220,
-          420,
-          640,
-          80
-        ]
-      ],
-      "covers": [
-        {
-          "id": "c1",
-          "art": "pot",
-          "x": 420,
-          "y": 460
-        }
-      ],
-      "spots": [
-        {
-          "id": "s1",
-          "art": "drawer",
-          "x": 860,
-          "y": 1060
-        }
-      ],
-      "boxes": [
-        {
-          "kind": "plates",
-          "icon": "plate"
-        },
-        {
-          "kind": "glasses",
-          "icon": "glass"
-        },
-        {
-          "kind": "napkins",
-          "icon": "napkin"
-        }
-      ],
-      "items": [
-        {
-          "art": "plate",
-          "box": "plates"
-        },
-        {
-          "art": "plate",
-          "box": "plates"
-        },
-        {
-          "art": "plate",
-          "box": "plates",
-          "under": "c1"
-        },
-        {
-          "art": "glass",
-          "box": "glasses"
-        },
-        {
-          "art": "glass",
-          "box": "glasses"
-        },
-        {
-          "art": "glass",
-          "box": "glasses"
-        },
-        {
-          "art": "napkin",
-          "box": "napkins"
-        },
-        {
-          "art": "napkin",
-          "box": "napkins",
-          "color": "yellow",
-          "hidden": "s1"
-        }
-      ]
+     "kind": "umbrellas",
+     "name": "Umbrellas",
+     "icon": "umbrella"
     },
     {
-      "name": "Porch",
-      "theme": "porch",
-      "wall": "#BDE6F7",
-      "floor": "#C99366",
-      "tip": "Last stop, the porch! Clean the dusty lanterns.",
-      "zones": [
-        [
-          60,
-          760,
-          960,
-          380
-        ]
-      ],
-      "boxes": [
-        {
-          "kind": "garden",
-          "icon": "trowel"
-        },
-        {
-          "kind": "lanterns",
-          "icon": "lantern"
-        },
-        {
-          "kind": "balloons",
-          "icon": "balloon"
-        }
-      ],
-      "items": [
-        {
-          "art": "trowel",
-          "box": "garden"
-        },
-        {
-          "art": "gloves",
-          "box": "garden"
-        },
-        {
-          "art": "flowerpot",
-          "box": "garden"
-        },
-        {
-          "art": "lantern",
-          "box": "lanterns",
-          "dusty": true
-        },
-        {
-          "art": "lantern",
-          "box": "lanterns",
-          "color": "orange",
-          "dusty": true
-        },
-        {
-          "art": "balloon",
-          "box": "balloons"
-        },
-        {
-          "art": "balloon",
-          "box": "balloons",
-          "color": "blue"
-        },
-        {
-          "art": "balloon",
-          "box": "balloons",
-          "color": "yellow"
-        }
-      ]
+     "kind": "keys",
+     "name": "Keys",
+     "icon": "keys"
     }
-  ]
+   ],
+   "items": [
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "red"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "blue"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "green"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "yellow"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "purple"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "orange"
+    },
+    {
+     "art": "shoe",
+     "box": "shoes",
+     "color": "teal"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "purple"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "teal"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "red"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "blue"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "yellow"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "green"
+    },
+    {
+     "art": "umbrella",
+     "box": "umbrellas",
+     "color": "pink"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "yellow"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "grey"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "blue"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "red"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "green"
+    },
+    {
+     "art": "keys",
+     "box": "keys",
+     "color": "purple"
+    }
+   ],
+   "mix": 2.4
+  },
+  {
+   "name": "Dining room",
+   "theme": "dining",
+   "wall": "#FFE9B0",
+   "floor": "#E0B48A",
+   "boxSlots": 2,
+   "tip": "Now the dining room. Check the drawer!",
+   "piles": [
+    [
+     200,
+     980,
+     130
+    ],
+    [
+     540,
+     1060,
+     130
+    ],
+    [
+     880,
+     980,
+     130
+    ],
+    [
+     400,
+     450,
+     120
+    ],
+    [
+     700,
+     450,
+     120
+    ]
+   ],
+   "spots": [
+    {
+     "id": "s1",
+     "art": "drawer",
+     "x": 880,
+     "y": 1110
+    }
+   ],
+   "boxes": [
+    {
+     "kind": "plates",
+     "name": "Plates",
+     "icon": "plate"
+    },
+    {
+     "kind": "glasses",
+     "name": "Glasses",
+     "icon": "glass"
+    },
+    {
+     "kind": "napkins",
+     "name": "Napkins",
+     "icon": "napkin"
+    }
+   ],
+   "items": [
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "plate",
+     "box": "plates",
+     "hidden": "s1"
+    },
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "plate",
+     "box": "plates"
+    },
+    {
+     "art": "glass",
+     "box": "glasses"
+    },
+    {
+     "art": "teacup",
+     "box": "glasses"
+    },
+    {
+     "art": "mug",
+     "box": "glasses"
+    },
+    {
+     "art": "glass",
+     "box": "glasses"
+    },
+    {
+     "art": "teacup",
+     "box": "glasses"
+    },
+    {
+     "art": "mug",
+     "box": "glasses"
+    },
+    {
+     "art": "glass",
+     "box": "glasses"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "pink"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "yellow",
+     "hidden": "s1"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "blue"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "green"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "purple"
+    },
+    {
+     "art": "napkin",
+     "box": "napkins",
+     "color": "orange"
+    }
+   ],
+   "mix": 2.4
+  },
+  {
+   "name": "Porch",
+   "theme": "porch",
+   "wall": "#BDE6F7",
+   "floor": "#C99366",
+   "boxSlots": 2,
+   "tip": "Last stop, the porch! Clean the dusty lanterns.",
+   "piles": [
+    [
+     200,
+     960,
+     140
+    ],
+    [
+     540,
+     1050,
+     140
+    ],
+    [
+     880,
+     960,
+     140
+    ]
+   ],
+   "boxes": [
+    {
+     "kind": "garden",
+     "name": "Garden",
+     "icon": "trowel"
+    },
+    {
+     "kind": "lanterns",
+     "name": "Lanterns",
+     "icon": "lantern"
+    },
+    {
+     "kind": "balloons",
+     "name": "Balloons",
+     "icon": "balloon"
+    }
+   ],
+   "items": [
+    {
+     "art": "trowel",
+     "box": "garden"
+    },
+    {
+     "art": "gloves",
+     "box": "garden"
+    },
+    {
+     "art": "flowerpot",
+     "box": "garden"
+    },
+    {
+     "art": "wateringcan",
+     "box": "garden"
+    },
+    {
+     "art": "trowel",
+     "box": "garden"
+    },
+    {
+     "art": "gloves",
+     "box": "garden"
+    },
+    {
+     "art": "flowerpot",
+     "box": "garden"
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "yellow",
+     "dusty": true
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "orange"
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "teal",
+     "dusty": true
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "pink"
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "yellow",
+     "dusty": true
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "orange"
+    },
+    {
+     "art": "lantern",
+     "box": "lanterns",
+     "color": "teal",
+     "dusty": true
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "red"
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "blue"
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "yellow"
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "green"
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "pink"
+    },
+    {
+     "art": "balloon",
+     "box": "balloons",
+     "color": "purple"
+    }
+   ],
+   "mix": 2.4
+  }
+ ]
 }

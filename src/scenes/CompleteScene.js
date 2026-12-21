@@ -12,7 +12,7 @@ export default class CompleteScene extends Phaser.Scene {
     super('Complete');
   }
 
-  create({ index, stars, wrong, usedHint }) {
+  create({ index, stars, peakTray = 0, usedHelp = false }) {
     const lvl = LEVELS[index];
     const finale = !!lvl.finale;
     const improved = save.recordStars(lvl.id, stars);
@@ -34,8 +34,9 @@ export default class CompleteScene extends Phaser.Scene {
         });
       }
     }
-    const note = usedHint ? 'Used a hint (max 2 stars)' : wrong === 0 ? 'Perfect sorting!' : `${wrong} wrong ${wrong === 1 ? 'drop' : 'drops'}`;
-    this.add.text(540, top + 500, note + (improved && stars < 3 ? '' : ''), textStyle(40, HEX.ink)).setOrigin(0.5).setAlpha(0.8);
+    const note = usedHelp ? 'Used a hint or undo (max 2 stars)' : peakTray === 0 ? 'Perfect: the tray stayed empty!' : `Tray peak: ${peakTray} of 7 slots`;
+    this.add.text(540, top + 500, note, textStyle(40, HEX.ink)).setOrigin(0.5).setAlpha(0.8);
+    void improved;
 
     if (finale) {
       const total = save.totalStars();

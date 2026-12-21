@@ -1,105 +1,227 @@
 {
-  "id": "l08",
-  "name": "Garage",
-  "theme": "garage",
-  "wall": "#D7D2CB",
-  "floor": "#C9B8A0",
-  "tip": "Dusty! Rub an item with your finger to clean it first.",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      70,
-      440,
-      500,
-      80
-    ]
+ "id": "l08",
+ "name": "Garage",
+ "theme": "garage",
+ "wall": "#D7D2CB",
+ "floor": "#C9B8A0",
+ "boxSlots": 3,
+ "tip": "Dusty! Rub an item with your finger to clean it first.",
+ "piles": [
+  [
+   180,
+   960,
+   140
   ],
-  "boxes": [
-    {
-      "kind": "tools",
-      "icon": "hammer"
-    },
-    {
-      "kind": "sports",
-      "icon": "ball"
-    },
-    {
-      "kind": "garden",
-      "icon": "wateringcan"
-    }
+  [
+   500,
+   1050,
+   140
   ],
-  "items": [
-    {
-      "art": "hammer",
-      "box": "tools",
-      "dusty": true
-    },
-    {
-      "art": "wrench",
-      "box": "tools"
-    },
-    {
-      "art": "screwdriver",
-      "box": "tools"
-    },
-    {
-      "art": "saw",
-      "box": "tools",
-      "dusty": true
-    },
-    {
-      "art": "drill",
-      "box": "tools"
-    },
-    {
-      "art": "racket",
-      "box": "sports",
-      "dusty": true
-    },
-    {
-      "art": "helmet",
-      "box": "sports"
-    },
-    {
-      "art": "skateboard",
-      "box": "sports",
-      "dusty": true
-    },
-    {
-      "art": "ball",
-      "box": "sports"
-    },
-    {
-      "art": "frisbee",
-      "box": "sports"
-    },
-    {
-      "art": "wateringcan",
-      "box": "garden",
-      "dusty": true
-    },
-    {
-      "art": "trowel",
-      "box": "garden"
-    },
-    {
-      "art": "gloves",
-      "box": "garden",
-      "dusty": true
-    },
-    {
-      "art": "flowerpot",
-      "box": "garden"
-    },
-    {
-      "art": "hose",
-      "box": "garden",
-      "dusty": true
-    }
+  [
+   840,
+   970,
+   140
+  ],
+  [
+   320,
+   470,
+   140
+  ],
+  [
+   800,
+   300,
+   110
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "tools",
+   "name": "Tools",
+   "icon": "hammer"
+  },
+  {
+   "kind": "sports",
+   "name": "Sports",
+   "icon": "ball"
+  },
+  {
+   "kind": "garden",
+   "name": "Garden",
+   "icon": "wateringcan"
+  },
+  {
+   "kind": "paint",
+   "name": "Paint",
+   "icon": "can",
+   "iconColor": "blue"
+  }
+ ],
+ "items": [
+  {
+   "art": "hammer",
+   "box": "tools",
+   "dusty": true
+  },
+  {
+   "art": "wrench",
+   "box": "tools"
+  },
+  {
+   "art": "screwdriver",
+   "box": "tools"
+  },
+  {
+   "art": "saw",
+   "box": "tools",
+   "dusty": true
+  },
+  {
+   "art": "drill",
+   "box": "tools"
+  },
+  {
+   "art": "hammer",
+   "box": "tools"
+  },
+  {
+   "art": "wrench",
+   "box": "tools",
+   "dusty": true
+  },
+  {
+   "art": "saw",
+   "box": "tools"
+  },
+  {
+   "art": "drill",
+   "box": "tools"
+  },
+  {
+   "art": "racket",
+   "box": "sports",
+   "dusty": true
+  },
+  {
+   "art": "helmet",
+   "box": "sports"
+  },
+  {
+   "art": "skateboard",
+   "box": "sports"
+  },
+  {
+   "art": "ball",
+   "box": "sports",
+   "dusty": true
+  },
+  {
+   "art": "frisbee",
+   "box": "sports"
+  },
+  {
+   "art": "racket",
+   "box": "sports"
+  },
+  {
+   "art": "helmet",
+   "box": "sports",
+   "dusty": true
+  },
+  {
+   "art": "ball",
+   "box": "sports"
+  },
+  {
+   "art": "frisbee",
+   "box": "sports"
+  },
+  {
+   "art": "wateringcan",
+   "box": "garden",
+   "dusty": true
+  },
+  {
+   "art": "trowel",
+   "box": "garden"
+  },
+  {
+   "art": "gloves",
+   "box": "garden"
+  },
+  {
+   "art": "flowerpot",
+   "box": "garden",
+   "dusty": true
+  },
+  {
+   "art": "hose",
+   "box": "garden"
+  },
+  {
+   "art": "trowel",
+   "box": "garden"
+  },
+  {
+   "art": "gloves",
+   "box": "garden",
+   "dusty": true
+  },
+  {
+   "art": "flowerpot",
+   "box": "garden"
+  },
+  {
+   "art": "hose",
+   "box": "garden"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "red",
+   "dusty": true
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "blue"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "yellow"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "green",
+   "dusty": true
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "purple"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "orange"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "teal",
+   "dusty": true
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "pink"
+  },
+  {
+   "art": "can",
+   "box": "paint",
+   "color": "red"
+  }
+ ],
+ "mix": 2.4
 }

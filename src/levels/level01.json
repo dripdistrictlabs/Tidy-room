@@ -1,68 +1,95 @@
 {
-  "id": "l01",
-  "name": "Tumble's bedroom",
-  "theme": "bedroom",
-  "wall": "#FFD9C2",
-  "floor": "#E0B48A",
-  "tip": "Drag each item into the box that matches it.",
-  "tutorial": true,
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      700,
-      540,
-      300,
-      90
-    ]
+ "id": "l01",
+ "name": "Tumble's bedroom",
+ "theme": "bedroom",
+ "wall": "#FFD9C2",
+ "floor": "#E0B48A",
+ "boxSlots": 2,
+ "tutorial": true,
+ "tip": "Tap an item to send it to its box.",
+ "piles": [
+  [
+   260,
+   930,
+   110
   ],
-  "boxes": [
-    {
-      "kind": "toys",
-      "icon": "teddy"
-    },
-    {
-      "kind": "clothes",
-      "icon": "tshirt"
-    }
+  [
+   560,
+   1000,
+   120
   ],
-  "items": [
-    {
-      "art": "teddy",
-      "box": "toys"
-    },
-    {
-      "art": "ball",
-      "box": "toys"
-    },
-    {
-      "art": "toycar",
-      "box": "toys"
-    },
-    {
-      "art": "duck",
-      "box": "toys"
-    },
-    {
-      "art": "tshirt",
-      "box": "clothes"
-    },
-    {
-      "art": "sock",
-      "box": "clothes",
-      "color": "purple"
-    },
-    {
-      "art": "cap",
-      "box": "clothes"
-    },
-    {
-      "art": "scarf",
-      "box": "clothes"
-    }
+  [
+   840,
+   930,
+   110
+  ],
+  [
+   840,
+   580,
+   90
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "toys",
+   "name": "Toys",
+   "icon": "teddy"
+  },
+  {
+   "kind": "clothes",
+   "name": "Clothes",
+   "icon": "tshirt"
+  }
+ ],
+ "items": [
+  {
+   "art": "teddy",
+   "box": "toys"
+  },
+  {
+   "art": "ball",
+   "box": "toys"
+  },
+  {
+   "art": "toycar",
+   "box": "toys"
+  },
+  {
+   "art": "duck",
+   "box": "toys"
+  },
+  {
+   "art": "yoyo",
+   "box": "toys"
+  },
+  {
+   "art": "robot",
+   "box": "toys"
+  },
+  {
+   "art": "tshirt",
+   "box": "clothes"
+  },
+  {
+   "art": "sock",
+   "box": "clothes"
+  },
+  {
+   "art": "cap",
+   "box": "clothes"
+  },
+  {
+   "art": "scarf",
+   "box": "clothes"
+  },
+  {
+   "art": "sweater",
+   "box": "clothes"
+  },
+  {
+   "art": "hoodie",
+   "box": "clothes"
+  }
+ ],
+ "mix": 1.0
 }

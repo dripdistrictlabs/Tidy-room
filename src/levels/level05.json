@@ -1,134 +1,219 @@
 {
-  "id": "l05",
-  "name": "Living room",
-  "theme": "living",
-  "wall": "#FFE9B0",
-  "floor": "#E0B48A",
-  "tip": "3 things are hidden. Tap the sofa, the drawer and the rug!",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      180,
-      420,
-      400,
-      80
-    ]
+ "id": "l05",
+ "name": "Living room",
+ "theme": "living",
+ "wall": "#FFE9B0",
+ "floor": "#E0B48A",
+ "boxSlots": 3,
+ "tip": "Some things are hidden. Tap the sofa, the drawer and the rug!",
+ "piles": [
+  [
+   180,
+   950,
+   120
   ],
-  "spots": [
-    {
-      "id": "s1",
-      "art": "sofacushion",
-      "x": 380,
-      "y": 560
-    },
-    {
-      "id": "s2",
-      "art": "drawer",
-      "x": 910,
-      "y": 690
-    },
-    {
-      "id": "s3",
-      "art": "rugcorner",
-      "x": 180,
-      "y": 1080
-    }
+  [
+   450,
+   1040,
+   130
   ],
-  "boxes": [
-    {
-      "kind": "games",
-      "icon": "dice"
-    },
-    {
-      "kind": "tech",
-      "icon": "remote"
-    },
-    {
-      "kind": "cushions",
-      "icon": "cushion",
-      "iconColor": "yellow"
-    },
-    {
-      "kind": "books",
-      "icon": "novel"
-    }
+  [
+   740,
+   950,
+   130
   ],
-  "items": [
-    {
-      "art": "boardgame",
-      "box": "games"
-    },
-    {
-      "art": "cards",
-      "box": "games",
-      "hidden": "s3"
-    },
-    {
-      "art": "dice",
-      "box": "games"
-    },
-    {
-      "art": "jigsaw",
-      "box": "games"
-    },
-    {
-      "art": "remote",
-      "box": "tech",
-      "hidden": "s1"
-    },
-    {
-      "art": "headphones",
-      "box": "tech"
-    },
-    {
-      "art": "charger",
-      "box": "tech",
-      "hidden": "s2"
-    },
-    {
-      "art": "gamepad",
-      "box": "tech"
-    },
-    {
-      "art": "cushion",
-      "box": "cushions",
-      "color": "yellow"
-    },
-    {
-      "art": "cushion",
-      "box": "cushions",
-      "color": "pink"
-    },
-    {
-      "art": "cushion",
-      "box": "cushions",
-      "color": "blue"
-    },
-    {
-      "art": "cushion",
-      "box": "cushions",
-      "color": "green"
-    },
-    {
-      "art": "magazine",
-      "box": "books"
-    },
-    {
-      "art": "album",
-      "box": "books"
-    },
-    {
-      "art": "novel",
-      "box": "books"
-    },
-    {
-      "art": "cookbook",
-      "box": "books"
-    }
+  [
+   380,
+   470,
+   120
+  ],
+  [
+   900,
+   470,
+   90
   ]
+ ],
+ "spots": [
+  {
+   "id": "s1",
+   "art": "sofacushion",
+   "x": 380,
+   "y": 560
+  },
+  {
+   "id": "s2",
+   "art": "drawer",
+   "x": 910,
+   "y": 690
+  },
+  {
+   "id": "s3",
+   "art": "rugcorner",
+   "x": 980,
+   "y": 1100
+  }
+ ],
+ "boxes": [
+  {
+   "kind": "games",
+   "name": "Games",
+   "icon": "dice"
+  },
+  {
+   "kind": "tech",
+   "name": "Gadgets",
+   "icon": "remote"
+  },
+  {
+   "kind": "cushions",
+   "name": "Cushions",
+   "icon": "cushion",
+   "iconColor": "yellow"
+  },
+  {
+   "kind": "books",
+   "name": "Books",
+   "icon": "novel"
+  },
+  {
+   "kind": "toys",
+   "name": "Toys",
+   "icon": "teddy"
+  }
+ ],
+ "items": [
+  {
+   "art": "boardgame",
+   "box": "games"
+  },
+  {
+   "art": "cards",
+   "box": "games",
+   "hidden": "s2"
+  },
+  {
+   "art": "dice",
+   "box": "games"
+  },
+  {
+   "art": "jigsaw",
+   "box": "games"
+  },
+  {
+   "art": "dice",
+   "box": "games"
+  },
+  {
+   "art": "cards",
+   "box": "games"
+  },
+  {
+   "art": "remote",
+   "box": "tech",
+   "hidden": "s1"
+  },
+  {
+   "art": "headphones",
+   "box": "tech"
+  },
+  {
+   "art": "charger",
+   "box": "tech"
+  },
+  {
+   "art": "gamepad",
+   "box": "tech",
+   "hidden": "s1"
+  },
+  {
+   "art": "remote",
+   "box": "tech"
+  },
+  {
+   "art": "charger",
+   "box": "tech"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "yellow"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "pink"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "blue"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "green",
+   "hidden": "s3"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "purple"
+  },
+  {
+   "art": "cushion",
+   "box": "cushions",
+   "color": "orange"
+  },
+  {
+   "art": "magazine",
+   "box": "books"
+  },
+  {
+   "art": "album",
+   "box": "books"
+  },
+  {
+   "art": "novel",
+   "box": "books",
+   "hidden": "s3"
+  },
+  {
+   "art": "cookbook",
+   "box": "books"
+  },
+  {
+   "art": "comic",
+   "box": "books"
+  },
+  {
+   "art": "atlas",
+   "box": "books"
+  },
+  {
+   "art": "teddy",
+   "box": "toys"
+  },
+  {
+   "art": "ball",
+   "box": "toys"
+  },
+  {
+   "art": "duck",
+   "box": "toys",
+   "hidden": "s2"
+  },
+  {
+   "art": "toycar",
+   "box": "toys"
+  },
+  {
+   "art": "robot",
+   "box": "toys"
+  },
+  {
+   "art": "yoyo",
+   "box": "toys"
+  }
+ ],
+ "mix": 2.0
 }

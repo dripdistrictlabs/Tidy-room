@@ -82,12 +82,38 @@ const FURNITURE = {
 
 export function roomSvg(theme, wall, floor) {
   const f = FURNITURE[theme] ? FURNITURE[theme]() : '';
+  // Floor planks converge toward a vanishing point above the room for a sense of depth.
+  const vx = 540, vy = -900;
+  const planks = [];
+  for (let i = -8; i <= 8; i++) {
+    const bx = 540 + i * 150;
+    const t = (FLOOR_Y - vy) / (RH - vy);
+    const tx = vx + (bx - vx) * t;
+    planks.push(`<path d="M${tx.toFixed(1)} ${FLOOR_Y} L${bx} ${RH}" stroke="#000" stroke-opacity=".07" stroke-width="3"/>`);
+  }
+  const rows = [0, 1, 2, 3, 4, 5].map((i) => {
+    const y = FLOOR_Y + 40 + Math.pow(i / 5, 1.35) * (RH - FLOOR_Y - 40);
+    return `<path d="M0 ${y.toFixed(1)} h${RW}" stroke="#000" stroke-opacity=".06" stroke-width="3"/>`;
+  }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${RW}" height="${RH}" viewBox="0 0 ${RW} ${RH}">
+    <defs>
+      <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient>
+      <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".35" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+      <radialGradient id="vig" cx=".5" cy=".55" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#2b1d14" stop-opacity=".28"/></radialGradient>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".55"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></linearGradient>
+      <linearGradient id="aoTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+    </defs>
     <rect width="${RW}" height="${RH}" fill="${wall}"/>
+    <rect width="${RW}" height="${FLOOR_Y}" fill="url(#wallG)"/>
+    <rect width="${RW}" height="70" fill="url(#aoTop)"/>
     <rect x="0" y="${FLOOR_Y}" width="${RW}" height="${RH - FLOOR_Y}" fill="${floor}"/>
-    ${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M0 ${FLOOR_Y + 70 + i * 72} h${RW}" stroke="#000" stroke-opacity=".06" stroke-width="4"/>`).join('')}
+    ${planks.join('')}${rows}
+    <rect x="0" y="${FLOOR_Y}" width="${RW}" height="${RH - FLOOR_Y}" fill="url(#floorG)"/>
+    <rect x="0" y="${FLOOR_Y + 12}" width="${RW}" height="46" fill="url(#aoTop)"/>
     <rect x="0" y="${FLOOR_Y - 14}" width="${RW}" height="28" fill="#FFF4E6" stroke="${INK}" stroke-width="5"/>
     ${f}
+    <path d="M140 0 L420 0 L760 ${RH} L-60 ${RH} Z" fill="url(#beam)" opacity=".35"/>
+    <rect width="${RW}" height="${RH}" fill="url(#vig)"/>
   </svg>`;
 }
 

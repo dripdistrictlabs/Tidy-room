@@ -1,124 +1,218 @@
 {
-  "id": "l06",
-  "name": "Laundry room",
-  "theme": "laundry",
-  "wall": "#CFF0E0",
-  "floor": "#E0B48A",
-  "tip": "Socks go in pairs. Drag a sock onto its match first.",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      90,
-      340,
-      240,
-      60
-    ],
-    [
-      750,
-      340,
-      240,
-      60
-    ]
+ "id": "l06",
+ "name": "Laundry room",
+ "theme": "laundry",
+ "wall": "#CFF0E0",
+ "floor": "#E0B48A",
+ "boxSlots": 4,
+ "tip": "A breather: 4 boxes open at once. Enjoy the big pile!",
+ "piles": [
+  [
+   220,
+   960,
+   140
   ],
-  "boxes": [
-    {
-      "kind": "socks",
-      "icon": "sockpair",
-      "iconColor": "purple"
-    },
-    {
-      "kind": "shirts",
-      "icon": "shirt"
-    },
-    {
-      "kind": "towels",
-      "icon": "towel",
-      "iconColor": "orange"
-    }
+  [
+   540,
+   1040,
+   140
   ],
-  "items": [
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "pink",
-      "pair": "pink"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "pink",
-      "pair": "pink"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "blue",
-      "pair": "blue"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "blue",
-      "pair": "blue"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "yellow",
-      "pair": "yellow"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "yellow",
-      "pair": "yellow"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "purple",
-      "pair": "purple"
-    },
-    {
-      "art": "sock",
-      "box": "socks",
-      "color": "purple",
-      "pair": "purple"
-    },
-    {
-      "art": "shirt",
-      "box": "shirts",
-      "color": "blue"
-    },
-    {
-      "art": "shirt",
-      "box": "shirts",
-      "color": "white"
-    },
-    {
-      "art": "shirt",
-      "box": "shirts",
-      "color": "green"
-    },
-    {
-      "art": "towel",
-      "box": "towels",
-      "color": "orange"
-    },
-    {
-      "art": "towel",
-      "box": "towels",
-      "color": "teal"
-    },
-    {
-      "art": "towel",
-      "box": "towels",
-      "color": "pink"
-    }
+  [
+   860,
+   960,
+   140
+  ],
+  [
+   210,
+   330,
+   90
+  ],
+  [
+   870,
+   330,
+   90
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "socks",
+   "name": "Socks",
+   "icon": "sock",
+   "iconColor": "purple"
+  },
+  {
+   "kind": "shirts",
+   "name": "Shirts",
+   "icon": "shirt"
+  },
+  {
+   "kind": "towels",
+   "name": "Towels",
+   "icon": "towel",
+   "iconColor": "orange"
+  },
+  {
+   "kind": "caps",
+   "name": "Caps",
+   "icon": "cap"
+  },
+  {
+   "kind": "slippers",
+   "name": "Slippers",
+   "icon": "slipper"
+  }
+ ],
+ "items": [
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "pink"
+  },
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "blue"
+  },
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "yellow"
+  },
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "purple"
+  },
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "green"
+  },
+  {
+   "art": "sock",
+   "box": "socks",
+   "color": "orange"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "blue"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "white"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "green"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "pink"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "yellow"
+  },
+  {
+   "art": "shirt",
+   "box": "shirts",
+   "color": "purple"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "orange"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "teal"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "pink"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "yellow"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "blue"
+  },
+  {
+   "art": "towel",
+   "box": "towels",
+   "color": "green"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "red"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "blue"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "green"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "purple"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "orange"
+  },
+  {
+   "art": "cap",
+   "box": "caps",
+   "color": "teal"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "pink"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "blue"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "yellow"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "purple"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "green"
+  },
+  {
+   "art": "slipper",
+   "box": "slippers",
+   "color": "orange"
+  }
+ ],
+ "mix": 1.6
 }

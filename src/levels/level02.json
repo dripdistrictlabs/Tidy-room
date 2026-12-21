@@ -1,88 +1,128 @@
 {
-  "id": "l02",
-  "name": "Reading nook",
-  "theme": "nook",
-  "wall": "#DCD2FA",
-  "floor": "#E0B48A",
-  "tip": "Tip: tap an item, then tap a box. Box numbers show what is left.",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      650,
-      590,
-      300,
-      70
-    ],
-    [
-      100,
-      330,
-      330,
-      80
-    ]
+ "id": "l02",
+ "name": "Reading nook",
+ "theme": "nook",
+ "wall": "#DCD2FA",
+ "floor": "#E0B48A",
+ "boxSlots": 2,
+ "tip": "No box for it yet? It waits in the tray. Keep the tray tidy!",
+ "piles": [
+  [
+   220,
+   940,
+   120
   ],
-  "boxes": [
-    {
-      "kind": "books",
-      "icon": "storybook"
-    },
-    {
-      "kind": "toys",
-      "icon": "robot"
-    },
-    {
-      "kind": "clothes",
-      "icon": "sweater"
-    }
+  [
+   520,
+   1010,
+   120
   ],
-  "items": [
-    {
-      "art": "storybook",
-      "box": "books"
-    },
-    {
-      "art": "comic",
-      "box": "books"
-    },
-    {
-      "art": "notebook",
-      "box": "books"
-    },
-    {
-      "art": "atlas",
-      "box": "books"
-    },
-    {
-      "art": "yoyo",
-      "box": "toys"
-    },
-    {
-      "art": "kite",
-      "box": "toys"
-    },
-    {
-      "art": "puzzlebox",
-      "box": "toys"
-    },
-    {
-      "art": "robot",
-      "box": "toys"
-    },
-    {
-      "art": "sweater",
-      "box": "clothes"
-    },
-    {
-      "art": "slipper",
-      "box": "clothes"
-    },
-    {
-      "art": "hoodie",
-      "box": "clothes"
-    }
+  [
+   820,
+   940,
+   120
+  ],
+  [
+   780,
+   600,
+   100
+  ],
+  [
+   260,
+   360,
+   90
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "books",
+   "name": "Books",
+   "icon": "storybook"
+  },
+  {
+   "kind": "toys",
+   "name": "Toys",
+   "icon": "robot"
+  },
+  {
+   "kind": "clothes",
+   "name": "Clothes",
+   "icon": "sweater"
+  }
+ ],
+ "items": [
+  {
+   "art": "storybook",
+   "box": "books"
+  },
+  {
+   "art": "comic",
+   "box": "books"
+  },
+  {
+   "art": "notebook",
+   "box": "books"
+  },
+  {
+   "art": "atlas",
+   "box": "books"
+  },
+  {
+   "art": "novel",
+   "box": "books"
+  },
+  {
+   "art": "magazine",
+   "box": "books"
+  },
+  {
+   "art": "yoyo",
+   "box": "toys"
+  },
+  {
+   "art": "kite",
+   "box": "toys"
+  },
+  {
+   "art": "puzzlebox",
+   "box": "toys"
+  },
+  {
+   "art": "robot",
+   "box": "toys"
+  },
+  {
+   "art": "ball",
+   "box": "toys"
+  },
+  {
+   "art": "duck",
+   "box": "toys"
+  },
+  {
+   "art": "sweater",
+   "box": "clothes"
+  },
+  {
+   "art": "slipper",
+   "box": "clothes"
+  },
+  {
+   "art": "hoodie",
+   "box": "clothes"
+  },
+  {
+   "art": "sock",
+   "box": "clothes"
+  },
+  {
+   "art": "scarf",
+   "box": "clothes"
+  },
+  {
+   "art": "cap",
+   "box": "clothes"
+  }
+ ],
+ "mix": 1.4
 }

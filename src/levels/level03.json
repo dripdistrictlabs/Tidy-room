@@ -1,115 +1,157 @@
 {
-  "id": "l03",
-  "name": "Kitchen",
-  "theme": "kitchen",
-  "wall": "#CDEAF7",
-  "floor": "#E0B48A",
-  "tip": "Some things are under the dishes. Tap a plate or pot to move it.",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      40,
-      410,
-      1000,
-      90
-    ]
+ "id": "l03",
+ "name": "Kitchen",
+ "theme": "kitchen",
+ "wall": "#CDEAF7",
+ "floor": "#E0B48A",
+ "boxSlots": 3,
+ "tip": "Piles! You can only take what is on top.",
+ "piles": [
+  [
+   200,
+   960,
+   130
   ],
-  "boxes": [
-    {
-      "kind": "cutlery",
-      "icon": "fork"
-    },
-    {
-      "kind": "fruit",
-      "icon": "apple"
-    },
-    {
-      "kind": "cups",
-      "icon": "mug"
-    }
+  [
+   520,
+   1020,
+   130
   ],
-  "covers": [
-    {
-      "id": "c1",
-      "art": "plate",
-      "x": 260,
-      "y": 930
-    },
-    {
-      "id": "c2",
-      "art": "plate",
-      "x": 760,
-      "y": 960,
-      "color": "#FFF4E6"
-    },
-    {
-      "id": "c3",
-      "art": "pot",
-      "x": 520,
-      "y": 450
-    }
+  [
+   840,
+   960,
+   130
   ],
-  "items": [
-    {
-      "art": "fork",
-      "box": "cutlery"
-    },
-    {
-      "art": "spoon",
-      "box": "cutlery",
-      "under": "c1"
-    },
-    {
-      "art": "knife",
-      "box": "cutlery",
-      "under": "c3"
-    },
-    {
-      "art": "whisk",
-      "box": "cutlery"
-    },
-    {
-      "art": "ladle",
-      "box": "cutlery"
-    },
-    {
-      "art": "apple",
-      "box": "fruit"
-    },
-    {
-      "art": "banana",
-      "box": "fruit"
-    },
-    {
-      "art": "lemon",
-      "box": "fruit",
-      "under": "c2"
-    },
-    {
-      "art": "pear",
-      "box": "fruit"
-    },
-    {
-      "art": "mug",
-      "box": "cups"
-    },
-    {
-      "art": "teacup",
-      "box": "cups",
-      "under": "c3"
-    },
-    {
-      "art": "glass",
-      "box": "cups"
-    },
-    {
-      "art": "jug",
-      "box": "cups"
-    }
+  [
+   300,
+   450,
+   110
+  ],
+  [
+   760,
+   450,
+   110
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "cutlery",
+   "name": "Cutlery",
+   "icon": "fork"
+  },
+  {
+   "kind": "fruit",
+   "name": "Fruit",
+   "icon": "apple"
+  },
+  {
+   "kind": "cups",
+   "name": "Cups",
+   "icon": "mug"
+  },
+  {
+   "kind": "dishes",
+   "name": "Dishes",
+   "icon": "plate"
+  }
+ ],
+ "items": [
+  {
+   "art": "fork",
+   "box": "cutlery"
+  },
+  {
+   "art": "spoon",
+   "box": "cutlery"
+  },
+  {
+   "art": "knife",
+   "box": "cutlery"
+  },
+  {
+   "art": "whisk",
+   "box": "cutlery"
+  },
+  {
+   "art": "ladle",
+   "box": "cutlery"
+  },
+  {
+   "art": "spoon",
+   "box": "cutlery"
+  },
+  {
+   "art": "apple",
+   "box": "fruit"
+  },
+  {
+   "art": "banana",
+   "box": "fruit"
+  },
+  {
+   "art": "lemon",
+   "box": "fruit"
+  },
+  {
+   "art": "pear",
+   "box": "fruit"
+  },
+  {
+   "art": "apple",
+   "box": "fruit"
+  },
+  {
+   "art": "pear",
+   "box": "fruit"
+  },
+  {
+   "art": "mug",
+   "box": "cups"
+  },
+  {
+   "art": "teacup",
+   "box": "cups"
+  },
+  {
+   "art": "glass",
+   "box": "cups"
+  },
+  {
+   "art": "jug",
+   "box": "cups"
+  },
+  {
+   "art": "mug",
+   "box": "cups"
+  },
+  {
+   "art": "teacup",
+   "box": "cups"
+  },
+  {
+   "art": "plate",
+   "box": "dishes"
+  },
+  {
+   "art": "pot",
+   "box": "dishes"
+  },
+  {
+   "art": "plate",
+   "box": "dishes"
+  },
+  {
+   "art": "pot",
+   "box": "dishes"
+  },
+  {
+   "art": "plate",
+   "box": "dishes"
+  },
+  {
+   "art": "plate",
+   "box": "dishes"
+  }
+ ],
+ "mix": 1.6
 }

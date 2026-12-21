@@ -1,146 +1,273 @@
 {
-  "id": "l09",
-  "name": "Pantry",
-  "theme": "pantry",
-  "wall": "#FBD5E0",
-  "floor": "#E0B48A",
-  "tip": "Only 3 boxes fit. When a box is full, the next kind arrives.",
-  "boxSlots": 3,
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      110,
-      130,
-      860,
-      70
-    ],
-    [
-      110,
-      330,
-      860,
-      70
-    ],
-    [
-      110,
-      530,
-      860,
-      70
-    ]
+ "id": "l09",
+ "name": "Pantry",
+ "theme": "pantry",
+ "wall": "#FBD5E0",
+ "floor": "#E0B48A",
+ "boxSlots": 3,
+ "tip": "A full pantry! Plan which items can wait in the tray.",
+ "piles": [
+  [
+   180,
+   960,
+   140
   ],
-  "boxes": [
-    {
-      "kind": "cans",
-      "icon": "can"
-    },
-    {
-      "kind": "jars",
-      "icon": "jar"
-    },
-    {
-      "kind": "pasta",
-      "icon": "pasta"
-    },
-    {
-      "kind": "snacks",
-      "icon": "snack"
-    },
-    {
-      "kind": "spices",
-      "icon": "spice"
-    }
+  [
+   520,
+   1050,
+   150
   ],
-  "items": [
-    {
-      "art": "can",
-      "box": "cans",
-      "color": "red"
-    },
-    {
-      "art": "can",
-      "box": "cans",
-      "color": "green"
-    },
-    {
-      "art": "can",
-      "box": "cans",
-      "color": "orange"
-    },
-    {
-      "art": "can",
-      "box": "cans",
-      "color": "blue"
-    },
-    {
-      "art": "jar",
-      "box": "jars",
-      "color": "pink"
-    },
-    {
-      "art": "jar",
-      "box": "jars",
-      "color": "purple"
-    },
-    {
-      "art": "jar",
-      "box": "jars",
-      "color": "orange"
-    },
-    {
-      "art": "jar",
-      "box": "jars",
-      "color": "red"
-    },
-    {
-      "art": "pasta",
-      "box": "pasta"
-    },
-    {
-      "art": "pasta",
-      "box": "pasta"
-    },
-    {
-      "art": "pasta",
-      "box": "pasta"
-    },
-    {
-      "art": "snack",
-      "box": "snacks",
-      "color": "orange"
-    },
-    {
-      "art": "snack",
-      "box": "snacks",
-      "color": "yellow"
-    },
-    {
-      "art": "snack",
-      "box": "snacks",
-      "color": "teal"
-    },
-    {
-      "art": "snack",
-      "box": "snacks",
-      "color": "pink"
-    },
-    {
-      "art": "spice",
-      "box": "spices",
-      "color": "red"
-    },
-    {
-      "art": "spice",
-      "box": "spices",
-      "color": "green"
-    },
-    {
-      "art": "spice",
-      "box": "spices",
-      "color": "brown"
-    }
+  [
+   860,
+   960,
+   140
+  ],
+  [
+   300,
+   160,
+   130
+  ],
+  [
+   760,
+   360,
+   130
+  ],
+  [
+   400,
+   560,
+   130
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "cans",
+   "name": "Cans",
+   "icon": "can"
+  },
+  {
+   "kind": "jars",
+   "name": "Jars",
+   "icon": "jar"
+  },
+  {
+   "kind": "pasta",
+   "name": "Pasta",
+   "icon": "pasta"
+  },
+  {
+   "kind": "snacks",
+   "name": "Snacks",
+   "icon": "snack"
+  },
+  {
+   "kind": "spices",
+   "name": "Spices",
+   "icon": "spice"
+  },
+  {
+   "kind": "fruit",
+   "name": "Fruit",
+   "icon": "apple"
+  },
+  {
+   "kind": "cups",
+   "name": "Cups",
+   "icon": "mug"
+  }
+ ],
+ "items": [
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "red"
+  },
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "green"
+  },
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "orange"
+  },
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "blue"
+  },
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "yellow"
+  },
+  {
+   "art": "can",
+   "box": "cans",
+   "color": "purple"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "pink"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "purple"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "orange"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "red"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "green"
+  },
+  {
+   "art": "jar",
+   "box": "jars",
+   "color": "yellow"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "pasta",
+   "box": "pasta"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "orange"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "yellow"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "teal"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "pink"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "red"
+  },
+  {
+   "art": "snack",
+   "box": "snacks",
+   "color": "green"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "red"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "green"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "brown"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "orange"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "yellow"
+  },
+  {
+   "art": "spice",
+   "box": "spices",
+   "color": "purple"
+  },
+  {
+   "art": "apple",
+   "box": "fruit"
+  },
+  {
+   "art": "banana",
+   "box": "fruit"
+  },
+  {
+   "art": "lemon",
+   "box": "fruit"
+  },
+  {
+   "art": "pear",
+   "box": "fruit"
+  },
+  {
+   "art": "apple",
+   "box": "fruit"
+  },
+  {
+   "art": "banana",
+   "box": "fruit"
+  },
+  {
+   "art": "mug",
+   "box": "cups"
+  },
+  {
+   "art": "teacup",
+   "box": "cups"
+  },
+  {
+   "art": "glass",
+   "box": "cups"
+  },
+  {
+   "art": "jug",
+   "box": "cups"
+  },
+  {
+   "art": "mug",
+   "box": "cups"
+  },
+  {
+   "art": "teacup",
+   "box": "cups"
+  }
+ ],
+ "mix": 2.6
 }

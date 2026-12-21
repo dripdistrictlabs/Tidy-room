@@ -1,112 +1,181 @@
 {
-  "id": "l04",
-  "name": "Bathroom",
-  "theme": "bathroom",
-  "wall": "#E3F4FB",
-  "floor": "#A8D8F0",
-  "tip": "New rule: sort by color, not by kind!",
-  "zones": [
-    [
-      60,
-      830,
-      960,
-      320
-    ],
-    [
-      580,
-      470,
-      420,
-      70
-    ]
+ "id": "l04",
+ "name": "Bathroom",
+ "theme": "bathroom",
+ "wall": "#E3F4FB",
+ "floor": "#A8D8F0",
+ "boxSlots": 3,
+ "tip": "New rule: sort by color, not by kind!",
+ "piles": [
+  [
+   200,
+   960,
+   130
   ],
-  "boxes": [
-    {
-      "kind": "blue",
-      "swatch": "blue"
-    },
-    {
-      "kind": "pink",
-      "swatch": "pink"
-    },
-    {
-      "kind": "yellow",
-      "swatch": "yellow"
-    },
-    {
-      "kind": "green",
-      "swatch": "green"
-    }
+  [
+   520,
+   1030,
+   130
   ],
-  "items": [
-    {
-      "art": "towel",
-      "box": "blue",
-      "color": "blue"
-    },
-    {
-      "art": "toothbrush",
-      "box": "blue",
-      "color": "blue"
-    },
-    {
-      "art": "soap",
-      "box": "blue",
-      "color": "blue"
-    },
-    {
-      "art": "boat",
-      "box": "blue",
-      "color": "blue"
-    },
-    {
-      "art": "towel",
-      "box": "pink",
-      "color": "pink"
-    },
-    {
-      "art": "toothbrush",
-      "box": "pink",
-      "color": "pink"
-    },
-    {
-      "art": "soap",
-      "box": "pink",
-      "color": "pink"
-    },
-    {
-      "art": "boat",
-      "box": "pink",
-      "color": "pink"
-    },
-    {
-      "art": "towel",
-      "box": "yellow",
-      "color": "yellow"
-    },
-    {
-      "art": "soap",
-      "box": "yellow",
-      "color": "yellow"
-    },
-    {
-      "art": "boat",
-      "box": "yellow",
-      "color": "yellow"
-    },
-    {
-      "art": "towel",
-      "box": "green",
-      "color": "green"
-    },
-    {
-      "art": "toothbrush",
-      "box": "green",
-      "color": "green"
-    },
-    {
-      "art": "soap",
-      "box": "green",
-      "color": "green"
-    }
+  [
+   850,
+   960,
+   130
+  ],
+  [
+   780,
+   470,
+   120
+  ],
+  [
+   240,
+   520,
+   110
   ]
+ ],
+ "boxes": [
+  {
+   "kind": "blue",
+   "name": "Blue",
+   "swatch": "blue"
+  },
+  {
+   "kind": "pink",
+   "name": "Pink",
+   "swatch": "pink"
+  },
+  {
+   "kind": "yellow",
+   "name": "Yellow",
+   "swatch": "yellow"
+  },
+  {
+   "kind": "green",
+   "name": "Green",
+   "swatch": "green"
+  }
+ ],
+ "items": [
+  {
+   "art": "towel",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "toothbrush",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "soap",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "boat",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "towel",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "soap",
+   "box": "blue",
+   "color": "blue"
+  },
+  {
+   "art": "towel",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "toothbrush",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "soap",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "boat",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "towel",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "soap",
+   "box": "pink",
+   "color": "pink"
+  },
+  {
+   "art": "towel",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "toothbrush",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "soap",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "boat",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "towel",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "soap",
+   "box": "yellow",
+   "color": "yellow"
+  },
+  {
+   "art": "towel",
+   "box": "green",
+   "color": "green"
+  },
+  {
+   "art": "toothbrush",
+   "box": "green",
+   "color": "green"
+  },
+  {
+   "art": "soap",
+   "box": "green",
+   "color": "green"
+  },
+  {
+   "art": "boat",
+   "box": "green",
+   "color": "green"
+  },
+  {
+   "art": "towel",
+   "box": "green",
+   "color": "green"
+  },
+  {
+   "art": "soap",
+   "box": "green",
+   "color": "green"
+  }
+ ],
+ "mix": 1.6
 }

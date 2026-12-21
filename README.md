@@ -2,26 +2,29 @@
 
 A cozy portrait puzzle game: drag messy items into the right boxes and help **Tumble** the kitten tidy every room of the house. Built with **Phaser 3** and wrapped for iOS and Android with **Capacitor**.
 
-- 11 handmade rooms, one new twist per room (see [design doc](https://claude.ai/artifact/4mTqYs3TfxgKRRvWGgXHQy))
-- No timers and no game over: wrong drops only cost stars (0–1 wrong = 3 stars, 2–3 = 2, 4+ = 1; using a hint caps at 2)
-- Drag and drop, or tap an item then tap a box; long-press an item to see its name
-- All art is flat SVG drawn in code, all sounds are synthesized with Web Audio, so there are no asset files to manage
+- 11 rooms with clutter that grows from 12 items to 60
+- **Tap** an item on top of a pile: it flies into its box if that box is out, or waits in the **7-slot tray** if not
+- Covered items are dimmed and locked until everything on top of them is gone
+- Boxes show a name and a counter (e.g. `Toys 0/6`); a full box closes and the next one slides in
+- Tray full: a gentle choice to **Undo 3** (free) or restart the room, no lives
+- Stars come from the fullest the tray ever got (≤3 = 3 stars, 4–5 = 2, 6–7 = 1); a hint or undo caps at 2
+- All art is flat SVG drawn in code with a lighting pass for a soft 3D look; all sounds are synthesized, so there are no asset files
 
-## Rooms and twists
+## Rooms
 
-| # | Room | Twist |
-|---|------|-------|
-| 1 | Tumble's bedroom | Drag and drop, with a hand tutorial |
-| 2 | Reading nook | Tap-then-tap control, box counters |
-| 3 | Kitchen | Items stacked under plates and a pot |
-| 4 | Bathroom | Sort by color instead of kind |
-| 5 | Living room | Hidden spots: sofa, drawer, rug |
-| 6 | Laundry room | Pair the socks before boxing |
-| 7 | Study | Sort by size, boxes hold 5 |
-| 8 | Garage | Dusty items: rub clean first |
-| 9 | Pantry | Box queue: 3 slots for 5 kinds |
-| 10 | Playroom | Recap: stacks and hidden spots together |
-| 11 | Whole house: party prep | Three areas in one level, every twist once |
+| # | Room | Items | Twist |
+|---|------|------:|-------|
+| 1 | Tumble's bedroom | 12 | Tap to sort, with a hand tutorial |
+| 2 | Reading nook | 18 | The holding tray (3 kinds, 2 boxes) |
+| 3 | Kitchen | 24 | Deeper piles |
+| 4 | Bathroom | 24 | Sort by color |
+| 5 | Living room | 30 | Hidden spots: sofa, drawer, rug |
+| 6 | Laundry room | 30 | Breather: 4 boxes open |
+| 7 | Study | 30 | Sort by size, only 2 boxes open |
+| 8 | Garage | 36 | Dusty items: rub clean first |
+| 9 | Pantry | 42 | 7 kinds, tray planning (peak) |
+| 10 | Playroom | 48 | 8 kinds plus hidden spots (peak) |
+| 11 | Whole house: party prep | 60 | Three rooms in a row |
 
 ## Run it
 
@@ -66,16 +69,14 @@ scripts/check-levels.mjs
 {
   "id": "l03", "name": "Kitchen", "theme": "kitchen", "wall": "#CDEAF7", "floor": "#E0B48A",
   "tip": "Shown when the room opens",
-  "zones": [[x, y, w, h], ...],            // where items get scattered (room coords, 1080 x 1190)
-  "boxes": [{ "kind": "fruit", "icon": "apple" }],   // or "swatch": "blue", or "label": "S" + "capacity": 5
-  "boxSlots": 3,                            // optional: box queue
-  "covers": [{ "id": "c1", "art": "plate", "x": 260, "y": 930 }],
-  "spots":  [{ "id": "s1", "art": "drawer", "x": 910, "y": 690 }],
+  "boxSlots": 3,                               // boxes out at once; the rest queue up
+  "mix": 1.6,                                  // how much items of later boxes mix into the top layers
+  "piles": [[x, y, radius], ...],              // where items heap up (room coords, 1080 x 1190)
+  "boxes": [{ "kind": "fruit", "name": "Fruit", "icon": "apple" }],   // or "swatch": "blue", or "label": "S"
+  "spots": [{ "id": "s1", "art": "drawer", "x": 910, "y": 690 }],
   "items": [
     { "art": "apple", "box": "fruit" },
-    { "art": "lemon", "box": "fruit", "under": "c1" },
     { "art": "remote", "box": "tech", "hidden": "s1" },
-    { "art": "sock", "box": "socks", "color": "pink", "pair": "pink" },
     { "art": "hammer", "box": "tools", "dusty": true },
     { "art": "globe", "box": "large", "size": "large" }
   ]
