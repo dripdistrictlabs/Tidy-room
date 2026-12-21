@@ -1,0 +1,8 @@
+{
+  "appId": "com.dripdistrict.tidyroomdd",
+  "appName": "Tidy Room DD",
+  "webDir": "dist",
+  "backgroundColor": "#FFF4E6",
+  "ios": { "contentInset": "never" },
+  "android": { "backgroundColor": "#FFF4E6" }
+}

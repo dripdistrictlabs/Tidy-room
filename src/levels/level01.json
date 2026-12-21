@@ -1,0 +1,68 @@
+{
+  "id": "l01",
+  "name": "Tumble's bedroom",
+  "theme": "bedroom",
+  "wall": "#FFD9C2",
+  "floor": "#E0B48A",
+  "tip": "Drag each item into the box that matches it.",
+  "tutorial": true,
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      700,
+      540,
+      300,
+      90
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "toys",
+      "icon": "teddy"
+    },
+    {
+      "kind": "clothes",
+      "icon": "tshirt"
+    }
+  ],
+  "items": [
+    {
+      "art": "teddy",
+      "box": "toys"
+    },
+    {
+      "art": "ball",
+      "box": "toys"
+    },
+    {
+      "art": "toycar",
+      "box": "toys"
+    },
+    {
+      "art": "duck",
+      "box": "toys"
+    },
+    {
+      "art": "tshirt",
+      "box": "clothes"
+    },
+    {
+      "art": "sock",
+      "box": "clothes",
+      "color": "purple"
+    },
+    {
+      "art": "cap",
+      "box": "clothes"
+    },
+    {
+      "art": "scarf",
+      "box": "clothes"
+    }
+  ]
+}

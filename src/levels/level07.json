@@ -1,0 +1,116 @@
+{
+  "id": "l07",
+  "name": "Study",
+  "theme": "study",
+  "wall": "#DCD2FA",
+  "floor": "#E0B48A",
+  "tip": "Sort by size: small, medium and large. Each box holds 5.",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      110,
+      410,
+      420,
+      90
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "small",
+      "label": "S",
+      "capacity": 5
+    },
+    {
+      "kind": "medium",
+      "label": "M",
+      "capacity": 5
+    },
+    {
+      "kind": "large",
+      "label": "L",
+      "capacity": 5
+    }
+  ],
+  "items": [
+    {
+      "art": "eraser",
+      "box": "small",
+      "size": "small"
+    },
+    {
+      "art": "paperclip",
+      "box": "small",
+      "size": "small"
+    },
+    {
+      "art": "pencil",
+      "box": "small",
+      "size": "small"
+    },
+    {
+      "art": "stamp",
+      "box": "small",
+      "size": "small"
+    },
+    {
+      "art": "stickynotes",
+      "box": "small",
+      "size": "small"
+    },
+    {
+      "art": "stapler",
+      "box": "medium",
+      "size": "medium"
+    },
+    {
+      "art": "mug",
+      "box": "medium",
+      "size": "medium"
+    },
+    {
+      "art": "calculator",
+      "box": "medium",
+      "size": "medium"
+    },
+    {
+      "art": "notebook",
+      "box": "medium",
+      "size": "medium"
+    },
+    {
+      "art": "tape",
+      "box": "medium",
+      "size": "medium"
+    },
+    {
+      "art": "globe",
+      "box": "large",
+      "size": "large"
+    },
+    {
+      "art": "lamp",
+      "box": "large",
+      "size": "large"
+    },
+    {
+      "art": "binder",
+      "box": "large",
+      "size": "large"
+    },
+    {
+      "art": "laptop",
+      "box": "large",
+      "size": "large"
+    },
+    {
+      "art": "board",
+      "box": "large",
+      "size": "large"
+    }
+  ]
+}

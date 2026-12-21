@@ -1,0 +1,134 @@
+{
+  "id": "l05",
+  "name": "Living room",
+  "theme": "living",
+  "wall": "#FFE9B0",
+  "floor": "#E0B48A",
+  "tip": "3 things are hidden. Tap the sofa, the drawer and the rug!",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      180,
+      420,
+      400,
+      80
+    ]
+  ],
+  "spots": [
+    {
+      "id": "s1",
+      "art": "sofacushion",
+      "x": 380,
+      "y": 560
+    },
+    {
+      "id": "s2",
+      "art": "drawer",
+      "x": 910,
+      "y": 690
+    },
+    {
+      "id": "s3",
+      "art": "rugcorner",
+      "x": 180,
+      "y": 1080
+    }
+  ],
+  "boxes": [
+    {
+      "kind": "games",
+      "icon": "dice"
+    },
+    {
+      "kind": "tech",
+      "icon": "remote"
+    },
+    {
+      "kind": "cushions",
+      "icon": "cushion",
+      "iconColor": "yellow"
+    },
+    {
+      "kind": "books",
+      "icon": "novel"
+    }
+  ],
+  "items": [
+    {
+      "art": "boardgame",
+      "box": "games"
+    },
+    {
+      "art": "cards",
+      "box": "games",
+      "hidden": "s3"
+    },
+    {
+      "art": "dice",
+      "box": "games"
+    },
+    {
+      "art": "jigsaw",
+      "box": "games"
+    },
+    {
+      "art": "remote",
+      "box": "tech",
+      "hidden": "s1"
+    },
+    {
+      "art": "headphones",
+      "box": "tech"
+    },
+    {
+      "art": "charger",
+      "box": "tech",
+      "hidden": "s2"
+    },
+    {
+      "art": "gamepad",
+      "box": "tech"
+    },
+    {
+      "art": "cushion",
+      "box": "cushions",
+      "color": "yellow"
+    },
+    {
+      "art": "cushion",
+      "box": "cushions",
+      "color": "pink"
+    },
+    {
+      "art": "cushion",
+      "box": "cushions",
+      "color": "blue"
+    },
+    {
+      "art": "cushion",
+      "box": "cushions",
+      "color": "green"
+    },
+    {
+      "art": "magazine",
+      "box": "books"
+    },
+    {
+      "art": "album",
+      "box": "books"
+    },
+    {
+      "art": "novel",
+      "box": "books"
+    },
+    {
+      "art": "cookbook",
+      "box": "books"
+    }
+  ]
+}
