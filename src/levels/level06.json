@@ -1,0 +1,124 @@
+{
+  "id": "l06",
+  "name": "Laundry room",
+  "theme": "laundry",
+  "wall": "#CFF0E0",
+  "floor": "#E0B48A",
+  "tip": "Socks go in pairs. Drag a sock onto its match first.",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      90,
+      340,
+      240,
+      60
+    ],
+    [
+      750,
+      340,
+      240,
+      60
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "socks",
+      "icon": "sockpair",
+      "iconColor": "purple"
+    },
+    {
+      "kind": "shirts",
+      "icon": "shirt"
+    },
+    {
+      "kind": "towels",
+      "icon": "towel",
+      "iconColor": "orange"
+    }
+  ],
+  "items": [
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "pink",
+      "pair": "pink"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "pink",
+      "pair": "pink"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "blue",
+      "pair": "blue"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "blue",
+      "pair": "blue"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "yellow",
+      "pair": "yellow"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "yellow",
+      "pair": "yellow"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "purple",
+      "pair": "purple"
+    },
+    {
+      "art": "sock",
+      "box": "socks",
+      "color": "purple",
+      "pair": "purple"
+    },
+    {
+      "art": "shirt",
+      "box": "shirts",
+      "color": "blue"
+    },
+    {
+      "art": "shirt",
+      "box": "shirts",
+      "color": "white"
+    },
+    {
+      "art": "shirt",
+      "box": "shirts",
+      "color": "green"
+    },
+    {
+      "art": "towel",
+      "box": "towels",
+      "color": "orange"
+    },
+    {
+      "art": "towel",
+      "box": "towels",
+      "color": "teal"
+    },
+    {
+      "art": "towel",
+      "box": "towels",
+      "color": "pink"
+    }
+  ]
+}

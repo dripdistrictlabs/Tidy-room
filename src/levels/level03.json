@@ -1,0 +1,115 @@
+{
+  "id": "l03",
+  "name": "Kitchen",
+  "theme": "kitchen",
+  "wall": "#CDEAF7",
+  "floor": "#E0B48A",
+  "tip": "Some things are under the dishes. Tap a plate or pot to move it.",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      40,
+      410,
+      1000,
+      90
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "cutlery",
+      "icon": "fork"
+    },
+    {
+      "kind": "fruit",
+      "icon": "apple"
+    },
+    {
+      "kind": "cups",
+      "icon": "mug"
+    }
+  ],
+  "covers": [
+    {
+      "id": "c1",
+      "art": "plate",
+      "x": 260,
+      "y": 930
+    },
+    {
+      "id": "c2",
+      "art": "plate",
+      "x": 760,
+      "y": 960,
+      "color": "#FFF4E6"
+    },
+    {
+      "id": "c3",
+      "art": "pot",
+      "x": 520,
+      "y": 450
+    }
+  ],
+  "items": [
+    {
+      "art": "fork",
+      "box": "cutlery"
+    },
+    {
+      "art": "spoon",
+      "box": "cutlery",
+      "under": "c1"
+    },
+    {
+      "art": "knife",
+      "box": "cutlery",
+      "under": "c3"
+    },
+    {
+      "art": "whisk",
+      "box": "cutlery"
+    },
+    {
+      "art": "ladle",
+      "box": "cutlery"
+    },
+    {
+      "art": "apple",
+      "box": "fruit"
+    },
+    {
+      "art": "banana",
+      "box": "fruit"
+    },
+    {
+      "art": "lemon",
+      "box": "fruit",
+      "under": "c2"
+    },
+    {
+      "art": "pear",
+      "box": "fruit"
+    },
+    {
+      "art": "mug",
+      "box": "cups"
+    },
+    {
+      "art": "teacup",
+      "box": "cups",
+      "under": "c3"
+    },
+    {
+      "art": "glass",
+      "box": "cups"
+    },
+    {
+      "art": "jug",
+      "box": "cups"
+    }
+  ]
+}

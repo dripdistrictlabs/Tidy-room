@@ -1,0 +1,167 @@
+{
+  "id": "l10",
+  "name": "Playroom",
+  "theme": "playroom",
+  "wall": "#CDEAF7",
+  "floor": "#E0B48A",
+  "tip": "Everything you learned, all together. Take your time!",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      80,
+      400,
+      260,
+      60
+    ]
+  ],
+  "covers": [
+    {
+      "id": "c1",
+      "art": "cushion",
+      "color": "blue",
+      "x": 620,
+      "y": 900
+    },
+    {
+      "id": "c2",
+      "art": "boardgame",
+      "x": 300,
+      "y": 930
+    }
+  ],
+  "spots": [
+    {
+      "id": "s1",
+      "art": "toychest",
+      "x": 210,
+      "y": 780
+    },
+    {
+      "id": "s2",
+      "art": "laundrypile",
+      "x": 860,
+      "y": 1080
+    },
+    {
+      "id": "s3",
+      "art": "rugcorner",
+      "x": 560,
+      "y": 1110
+    }
+  ],
+  "boxes": [
+    {
+      "kind": "blocks",
+      "icon": "blocks"
+    },
+    {
+      "kind": "dolls",
+      "icon": "doll"
+    },
+    {
+      "kind": "cars",
+      "icon": "toycar"
+    },
+    {
+      "kind": "crayons",
+      "icon": "crayon"
+    }
+  ],
+  "items": [
+    {
+      "art": "blocks",
+      "box": "blocks"
+    },
+    {
+      "art": "blocks",
+      "box": "blocks",
+      "under": "c2"
+    },
+    {
+      "art": "blocks",
+      "box": "blocks"
+    },
+    {
+      "art": "blocks",
+      "box": "blocks",
+      "hidden": "s1"
+    },
+    {
+      "art": "doll",
+      "box": "dolls"
+    },
+    {
+      "art": "doll",
+      "box": "dolls",
+      "color": "purple"
+    },
+    {
+      "art": "doll",
+      "box": "dolls",
+      "color": "yellow",
+      "under": "c1"
+    },
+    {
+      "art": "doll",
+      "box": "dolls",
+      "color": "green"
+    },
+    {
+      "art": "toycar",
+      "box": "cars"
+    },
+    {
+      "art": "toycar",
+      "box": "cars",
+      "color": "red"
+    },
+    {
+      "art": "toycar",
+      "box": "cars",
+      "color": "green",
+      "hidden": "s2"
+    },
+    {
+      "art": "toycar",
+      "box": "cars",
+      "color": "yellow"
+    },
+    {
+      "art": "toycar",
+      "box": "cars",
+      "color": "purple",
+      "under": "c1"
+    },
+    {
+      "art": "crayon",
+      "box": "crayons"
+    },
+    {
+      "art": "crayon",
+      "box": "crayons",
+      "color": "red"
+    },
+    {
+      "art": "crayon",
+      "box": "crayons",
+      "color": "green",
+      "under": "c2"
+    },
+    {
+      "art": "crayon",
+      "box": "crayons",
+      "color": "yellow",
+      "hidden": "s3"
+    },
+    {
+      "art": "crayon",
+      "box": "crayons",
+      "color": "purple"
+    }
+  ]
+}

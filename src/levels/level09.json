@@ -1,0 +1,146 @@
+{
+  "id": "l09",
+  "name": "Pantry",
+  "theme": "pantry",
+  "wall": "#FBD5E0",
+  "floor": "#E0B48A",
+  "tip": "Only 3 boxes fit. When a box is full, the next kind arrives.",
+  "boxSlots": 3,
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      110,
+      130,
+      860,
+      70
+    ],
+    [
+      110,
+      330,
+      860,
+      70
+    ],
+    [
+      110,
+      530,
+      860,
+      70
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "cans",
+      "icon": "can"
+    },
+    {
+      "kind": "jars",
+      "icon": "jar"
+    },
+    {
+      "kind": "pasta",
+      "icon": "pasta"
+    },
+    {
+      "kind": "snacks",
+      "icon": "snack"
+    },
+    {
+      "kind": "spices",
+      "icon": "spice"
+    }
+  ],
+  "items": [
+    {
+      "art": "can",
+      "box": "cans",
+      "color": "red"
+    },
+    {
+      "art": "can",
+      "box": "cans",
+      "color": "green"
+    },
+    {
+      "art": "can",
+      "box": "cans",
+      "color": "orange"
+    },
+    {
+      "art": "can",
+      "box": "cans",
+      "color": "blue"
+    },
+    {
+      "art": "jar",
+      "box": "jars",
+      "color": "pink"
+    },
+    {
+      "art": "jar",
+      "box": "jars",
+      "color": "purple"
+    },
+    {
+      "art": "jar",
+      "box": "jars",
+      "color": "orange"
+    },
+    {
+      "art": "jar",
+      "box": "jars",
+      "color": "red"
+    },
+    {
+      "art": "pasta",
+      "box": "pasta"
+    },
+    {
+      "art": "pasta",
+      "box": "pasta"
+    },
+    {
+      "art": "pasta",
+      "box": "pasta"
+    },
+    {
+      "art": "snack",
+      "box": "snacks",
+      "color": "orange"
+    },
+    {
+      "art": "snack",
+      "box": "snacks",
+      "color": "yellow"
+    },
+    {
+      "art": "snack",
+      "box": "snacks",
+      "color": "teal"
+    },
+    {
+      "art": "snack",
+      "box": "snacks",
+      "color": "pink"
+    },
+    {
+      "art": "spice",
+      "box": "spices",
+      "color": "red"
+    },
+    {
+      "art": "spice",
+      "box": "spices",
+      "color": "green"
+    },
+    {
+      "art": "spice",
+      "box": "spices",
+      "color": "brown"
+    }
+  ]
+}

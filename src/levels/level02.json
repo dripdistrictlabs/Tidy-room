@@ -1,0 +1,88 @@
+{
+  "id": "l02",
+  "name": "Reading nook",
+  "theme": "nook",
+  "wall": "#DCD2FA",
+  "floor": "#E0B48A",
+  "tip": "Tip: tap an item, then tap a box. Box numbers show what is left.",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      650,
+      590,
+      300,
+      70
+    ],
+    [
+      100,
+      330,
+      330,
+      80
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "books",
+      "icon": "storybook"
+    },
+    {
+      "kind": "toys",
+      "icon": "robot"
+    },
+    {
+      "kind": "clothes",
+      "icon": "sweater"
+    }
+  ],
+  "items": [
+    {
+      "art": "storybook",
+      "box": "books"
+    },
+    {
+      "art": "comic",
+      "box": "books"
+    },
+    {
+      "art": "notebook",
+      "box": "books"
+    },
+    {
+      "art": "atlas",
+      "box": "books"
+    },
+    {
+      "art": "yoyo",
+      "box": "toys"
+    },
+    {
+      "art": "kite",
+      "box": "toys"
+    },
+    {
+      "art": "puzzlebox",
+      "box": "toys"
+    },
+    {
+      "art": "robot",
+      "box": "toys"
+    },
+    {
+      "art": "sweater",
+      "box": "clothes"
+    },
+    {
+      "art": "slipper",
+      "box": "clothes"
+    },
+    {
+      "art": "hoodie",
+      "box": "clothes"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "l08",
+  "name": "Garage",
+  "theme": "garage",
+  "wall": "#D7D2CB",
+  "floor": "#C9B8A0",
+  "tip": "Dusty! Rub an item with your finger to clean it first.",
+  "zones": [
+    [
+      60,
+      830,
+      960,
+      320
+    ],
+    [
+      70,
+      440,
+      500,
+      80
+    ]
+  ],
+  "boxes": [
+    {
+      "kind": "tools",
+      "icon": "hammer"
+    },
+    {
+      "kind": "sports",
+      "icon": "ball"
+    },
+    {
+      "kind": "garden",
+      "icon": "wateringcan"
+    }
+  ],
+  "items": [
+    {
+      "art": "hammer",
+      "box": "tools",
+      "dusty": true
+    },
+    {
+      "art": "wrench",
+      "box": "tools"
+    },
+    {
+      "art": "screwdriver",
+      "box": "tools"
+    },
+    {
+      "art": "saw",
+      "box": "tools",
+      "dusty": true
+    },
+    {
+      "art": "drill",
+      "box": "tools"
+    },
+    {
+      "art": "racket",
+      "box": "sports",
+      "dusty": true
+    },
+    {
+      "art": "helmet",
+      "box": "sports"
+    },
+    {
+      "art": "skateboard",
+      "box": "sports",
+      "dusty": true
+    },
+    {
+      "art": "ball",
+      "box": "sports"
+    },
+    {
+      "art": "frisbee",
+      "box": "sports"
+    },
+    {
+      "art": "wateringcan",
+      "box": "garden",
+      "dusty": true
+    },
+    {
+      "art": "trowel",
+      "box": "garden"
+    },
+    {
+      "art": "gloves",
+      "box": "garden",
+      "dusty": true
+    },
+    {
+      "art": "flowerpot",
+      "box": "garden"
+    },
+    {
+      "art": "hose",
+      "box": "garden",
+      "dusty": true
+    }
+  ]
+}
